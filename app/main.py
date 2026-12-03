@@ -9,7 +9,7 @@ Instrumentator().instrument(app).expose(app)
 
 @app.get("/")
 def root():
-    return {"message": "Hello from the DevOps project"}
+    return {"message": "Hello from the DevOps project to mr mayur"}
 
 
 @app.get("/health")
