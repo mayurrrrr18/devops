@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: devops-demo
-          image: ghcr.io/workspaces/devops:latest   # CI rewrites this line
+          image: ghcr.io/mayurrrrr18/devops:e6b0e938513b4aee32f0546f26ab4314c5dcd9d0
           ports:
             - containerPort: 8000
           readinessProbe:
